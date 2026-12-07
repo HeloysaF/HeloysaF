@@ -16,9 +16,7 @@
 ## ◆ Sobre mim
 
 Sou estudante de Engenharia de Software e gosto de acompanhar um projeto do começo ao fim: levantar os requisitos, modelar, documentar e só depois implementar. Hoje meu foco é Java e desenvolvimento web.
-
 Também participo de um projeto de **Iniciação Científica** na área de Engenharia de Software, em que estamos criando um jogo de tabuleiro para ensinar conceitos de gerenciamento de projetos de software.
-
 Estou buscando a minha **primeira oportunidade em tecnologia**, como estagiária ou desenvolvedora júnior.
 
 ![](https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:8B5CF6&height=2)
@@ -53,8 +51,7 @@ Estou buscando a minha **primeira oportunidade em tecnologia**, como estagiária
 `Java` `Banco de dados`
 
 **› O que é:** uma plataforma que aproxima a população das decisões da câmara de vereadores. As leis aparecem em linguagem simples e cada cidadão pode registrar a sua opinião. Os vereadores publicam as leis e acompanham o que as pessoas pensam.
-
-**› Minha atuação:** ajudei na ideia do projeto, montei o backlog e fiz a programação em Java, além do levantamento de requisitos, da documentação e da modelagem.
+**› Minha atuação:** ajudei na ideia do projeto, montei o backlog e fiz a programação em Java e  levantamento de requisitos.
 
 **› Status:** em desenvolvimento, com integração a banco de dados.
 
@@ -79,9 +76,7 @@ Estou buscando a minha **primeira oportunidade em tecnologia**, como estagiária
 ### Iniciação Científica
 
 `Engenharia de Software`
-
 **› O que é:** um jogo de tabuleiro criado para ensinar conceitos de gerenciamento de projetos de software.
-
 **› Status:** em desenvolvimento.
 
 ![](https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:8B5CF6&height=2)
