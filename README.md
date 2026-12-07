@@ -2,7 +2,7 @@
 
 ![Cabeçalho](https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:4C1D95,100:8B5CF6&height=200&section=header&text=Heloysa%20Fernandes&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Engenharia%20de%20Software&descSize=18&descAlignY=58)
 
-[![Animação de apresentação](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=750&lines=Estudante+de+Engenharia+de+Software;Java+%C2%B7+Desenvolvimento+Web;Em+busca+do+primeiro+est%C3%A1gio+em+tecnologia)](https://github.com/HeloysaF)
+[![Animação de apresentação](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=750&lines=Estudante+de+Engenharia+de+Software;Java+%C2%B7+Desenvolvimento+Web;Em+busca+da+primeira+oportu%C3%A1nidade+em+tecnologia)](https://github.com/HeloysaF)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heloysa-fernandes-soares-42300b352/) [![E-mail](https://img.shields.io/badge/E--mail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heloysarufino09@gmail.com)
 
