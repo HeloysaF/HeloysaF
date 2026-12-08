@@ -2,7 +2,7 @@
 
 ![Cabeçalho](https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:4C1D95,100:8B5CF6&height=200&section=header&text=Heloysa%20Fernandes&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Engenharia%20de%20Software&descSize=18&descAlignY=58)
 
-[![Animação de apresentação](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=750&lines=Estudante+de+Engenharia+de+Software;Java+%C2%B7+Desenvolvimento+Web;Em+busca+da+primeira+oportunidade+em+tecnologia)](https://github.com/HeloysaF)
+[![Animação de apresentação](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=750&lines=Estudante+de+Engenharia+de+Software;Java+%C2%B7+Desenvolvimento+Web;Em+busca+do+primeiro+est%C3%A1gio+em+tecnologia)](https://github.com/HeloysaF)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heloysa-fernandes-soares-42300b352/) [![E-mail](https://img.shields.io/badge/E--mail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heloysarufino09@gmail.com)
 
@@ -16,8 +16,12 @@
 ## ◆ Sobre mim
 
 Sou estudante de Engenharia de Software e gosto de acompanhar um projeto do começo ao fim: levantar os requisitos, modelar, documentar e só depois implementar. Hoje meu foco é Java e desenvolvimento web.
+
+Ainda estou definindo o caminho que quero seguir e estou entre duas áreas: **desenvolvedora** e **Product Owner**. O PO faz a ponte entre o cliente e o time: entende o que o cliente precisa, transforma isso em backlog e prioriza o que será entregue primeiro.
+
 Também participo de um projeto de **Iniciação Científica** na área de Engenharia de Software, em que estamos criando um jogo de tabuleiro para ensinar conceitos de gerenciamento de projetos de software.
-Estou buscando a minha **primeira oportunidade em tecnologia**, como estagiária ou desenvolvedora júnior.
+
+Estou buscando a minha **primeira oportunidade em tecnologia**, como estagiária na área de desenvolvimento ou de produto.
 
 ![](https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:8B5CF6&height=2)
 
@@ -51,7 +55,8 @@ Estou buscando a minha **primeira oportunidade em tecnologia**, como estagiária
 `Java` `Banco de dados`
 
 **› O que é:** uma plataforma que aproxima a população das decisões da câmara de vereadores. As leis aparecem em linguagem simples e cada cidadão pode registrar a sua opinião. Os vereadores publicam as leis e acompanham o que as pessoas pensam.
-**› Minha atuação:** ajudei na ideia do projeto, montei o backlog e fiz a programação em Java e  levantamento de requisitos.
+
+**› Minha atuação:** ajudei na ideia do projeto, montei o backlog e fiz a programação em Java, além do levantamento de requisitos, da documentação e da modelagem.
 
 **› Status:** em desenvolvimento, com integração a banco de dados.
 
@@ -76,7 +81,9 @@ Estou buscando a minha **primeira oportunidade em tecnologia**, como estagiária
 ### Iniciação Científica
 
 `Engenharia de Software`
+
 **› O que é:** um jogo de tabuleiro criado para ensinar conceitos de gerenciamento de projetos de software.
+
 **› Status:** em desenvolvimento.
 
 ![](https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:8B5CF6&height=2)
@@ -97,6 +104,8 @@ Estou buscando a minha **primeira oportunidade em tecnologia**, como estagiária
 ![Banco de Dados](https://img.shields.io/badge/Banco%20de%20Dados-1E1B4B?style=flat-square&labelColor=1E1B4B&color=8B5CF6)
 ![MySQL](https://img.shields.io/badge/MySQL-1E1B4B?style=flat-square&labelColor=1E1B4B&color=8B5CF6)
 ![Estruturas de Dados](https://img.shields.io/badge/Estruturas%20de%20Dados-1E1B4B?style=flat-square&labelColor=1E1B4B&color=8B5CF6)
+![Product Owner](https://img.shields.io/badge/Product%20Owner-1E1B4B?style=flat-square&labelColor=1E1B4B&color=8B5CF6)
+![Backlog](https://img.shields.io/badge/Backlog-1E1B4B?style=flat-square&labelColor=1E1B4B&color=8B5CF6)
 
 ![](https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:8B5CF6&height=2)
 
